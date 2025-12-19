@@ -290,11 +290,15 @@
 
 
 /* Content inside scrolling area */
+
+
 .scroll-content {
   display: flex;
+  width: max-content;
   gap: 60px;
-  animation: infiniteScroll 10s linear infinite;
+  animation: infiniteScroll 20s linear infinite;
 }
+
 
 .scroll-content img {
   height: 150px;
@@ -317,7 +321,7 @@
     transform: translateX(0);
   }
   to {
-    transform: translateX(-50%);
+    transform: translateX(-100%);
   }
 }
 
@@ -371,6 +375,8 @@
   font-size: 0.9rem;
   opacity: 0.85;
 }
+
+
 
 
 /* ===============================
